@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Dist|x64">
+      <Configuration>Dist</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{DF09880B-4B13-887C-D48E-9E7C4097937C}</ProjectGuid>
+    <IgnoreWarnCompileDuplicatedFilename>true</IgnoreWarnCompileDuplicatedFilename>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>NTX</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Dist|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(ProjectDir)..\bin\Debug-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Debug-windows-x86_64\NTX\</IntDir>
+    <TargetName>NTX</TargetName>
+    <TargetExt>.lib</TargetExt>
+    <LibraryPath>F:\VSProT\NTX\bin\Debug-windows-x86_64\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(ProjectDir)..\bin\Release-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Release-windows-x86_64\NTX\</IntDir>
+    <TargetName>NTX</TargetName>
+    <TargetExt>.lib</TargetExt>
+    <LibraryPath>F:\VSProT\NTX\bin\Debug-windows-x86_64\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">
+    <OutDir>$(ProjectDir)..\bin\Dist-windows-x86_64\</OutDir>
+    <IntDir>$(ProjectDir)..\bin-int\Dist-windows-x86_64\NTX\</IntDir>
+    <TargetName>NTX</TargetName>
+    <TargetExt>.lib</TargetExt>
+    <LibraryPath>F:\VSProT\NTX\bin\Debug-windows-x86_64\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>ntxpch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;NTX_DEBUG;%(PreprocessorDefinitions);YAML_CPP_STATIC_DEFINE;WIN32;_WINDOWS;_DEBUG;JPH_FLOATING_POINT_EXCEPTIONS_ENABLED;JPH_DEBUG_RENDERER;JPH_PROFILE_ENABLED;JPH_OBJECT_STREAM;JPH_USE_AVX2;JPH_USE_AVX;JPH_USE_SSE4_1;JPH_USE_SSE4_2;JPH_USE_LZCNT;JPH_USE_TZCNT;JPH_USE_F16C;JPH_USE_FMADD;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;src\NTX;vendor\spdlog\include;vendor\imgui;..\packages\directxtk_desktop_win10.2025.10.28.2\include;vendor;vendor\entt;vendor\yaml\include\;F:\VSPro\PhysX-main\PhysX-main\physx\include</AdditionalIncludeDirectories>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 /MDd %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+      <DisableSpecificWarnings>4305</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxguid.lib;DirectXTK.lib;yaml-cppd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\packages\directxtk_desktop_win10.2025.10.28.2\native\lib\x64\Debug;F:\VSProT\NTX\bin\Debug-windows-x86_64\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>ntxpch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;NTX_RELEASE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;src\NTX;vendor\spdlog\include;vendor\imgui;..\packages\directxtk_desktop_win10.2025.10.28.2\include;vendor;vendor\entt;vendor\yaml\include\</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 /MDd %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxguid.lib;DirectXTK.lib;yaml-cppd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\packages\directxtk_desktop_win10.2025.10.28.2\native\lib\x64\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>ntxpch.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;NTX_DIST;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;src\NTX;vendor\spdlog\include;vendor\imgui;..\packages\directxtk_desktop_win10.2025.10.28.2\include;vendor;vendor\entt;vendor\yaml\include\</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 /MDd %(AdditionalOptions)</AdditionalOptions>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <ExternalWarningLevel>Level3</ExternalWarningLevel>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Lib>
+      <AdditionalDependencies>d3d11.lib;dxguid.lib;DirectXTK.lib;yaml-cppd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>..\packages\directxtk_desktop_win10.2025.10.28.2\native\lib\x64\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="src\NTX\Core\GameFramework\Physics\PhysicsSystem.h" />
+    <ClInclude Include="src\NTX\Core\HAL\FileSystem.h" />
+    <ClInclude Include="src\NTX\Core\Lib.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\BillboardCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\LightBaseComponent.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\PlayerController.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\BindableCodex.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Billboard.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\BillboardComponent.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\PointLightCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\PointLightComponent.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\DetailCustomLibrary.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\SceneCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\SceneComponent.h" />
+    <ClInclude Include="src\NTX\Core\Serializer\SceneSerializer.h" />
+    <ClInclude Include="src\NTX\UI\ContentBrowerPanel.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\DetailCustomization.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\DetailCustomizationBase.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomManager.h" />
+    <ClInclude Include="src\NTX\Core\NTXStruct.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Object.h" />
+    <ClInclude Include="src\NTX\Core\Delegate.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Model.h" />
+    <ClInclude Include="src\NTX\Graphics\Renderer\RenderPhase.h" />
+    <ClInclude Include="src\NTX\UI\SceneHierarchyPanel.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Actor.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\ComponentBase.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\GameScene.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Scene.h" />
+    <ClInclude Include="src\NTX\UI\Layer.h" />
+    <ClInclude Include="src\NTX\Core\Utilities\Color.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Vertex.h" />
+    <ClInclude Include="src\NTX\Core\Utilities\FunctionLibrary\FunctionLibrary.h" />
+    <ClInclude Include="src\NTX.h" />
+    <ClInclude Include="src\NTX\Application.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\AudioManager.h" />
+    <ClInclude Include="src\NTX\Core\EntryPoint.h" />
+    <ClInclude Include="src\NTX\Core\Utilities\Math\Math.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\RuntimeGlobalContext.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\TickManager.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Tickable.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Bindable.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\BindableBase.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\ConstantBuffers.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\IndexBuffer.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\InputLayout.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\PixelShader.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Sampler.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Texture.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Topology.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\TransformCbuf.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\VertexBuffer.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\VertexShader.h" />
+    <ClInclude Include="src\NTX\Graphics\Camera.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Drawable.h" />
+    <ClInclude Include="src\NTX\Graphics\Graphics.h" />
+    <ClInclude Include="src\NTX\Input\Keyboard.h" />
+    <ClInclude Include="src\NTX\Input\Mouse.h" />
+    <ClInclude Include="src\NTX\Logger.h" />
+    <ClInclude Include="src\NTX\UI\ImguiManager.h" />
+    <ClInclude Include="src\NTX\Windows\NTXWin.h" />
+    <ClInclude Include="src\NTX\Windows\Window.h" />
+    <ClInclude Include="src\NTX\ntxpch.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Text.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\StaticMeshComponent.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\StaticMesh.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\World.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\StaticMeshCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\Core\Utilities\UUID.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Stencil.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\NTX\Core\GameFramework\Physics\PhysicsSystem.cpp" />
+    <ClCompile Include="src\NTX\Core\HAL\FileSystem.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\BillboardCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\LightBaseComponent.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\PlayerController.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\Billboard.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\BillboardComponent.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\PointLightCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\PointLightComponent.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\DetailCustomLibrary.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\SceneCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\SceneComponent.cpp" />
+    <ClCompile Include="src\NTX\Core\Serializer\SceneSerializer.cpp" />
+    <ClCompile Include="src\NTX\UI\ContentBrowerPanel.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\DetailCustomization.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomManager.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Object.cpp" />
+    <ClCompile Include="src\NTX\Core\Delegate.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\Model.cpp" />
+    <ClCompile Include="src\NTX\UI\SceneHierarchyPanel.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Actor.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\ComponentBase.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\GameScene.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Scene.cpp" />
+    <ClCompile Include="src\NTX\UI\Layer.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\Color.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Vertex.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\FunctionLibrary\FunctionLibrary.cpp" />
+    <ClCompile Include="src\NTX\Application.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\AudioManager.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\Math\Math.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\RuntimeGlobalContext.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\TickManager.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Tickable.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Bindable.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\ConstantBuffers.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\IndexBuffer.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\InputLayout.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\PixelShader.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Sampler.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Texture.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Topology.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\TransformCbuf.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\VertexBuffer.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\VertexShader.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Camera.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\Drawable.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Graphics.cpp" />
+    <ClCompile Include="src\NTX\Input\Keyboard.cpp" />
+    <ClCompile Include="src\NTX\Input\Mouse.cpp" />
+    <ClCompile Include="src\NTX\Logger.cpp" />
+    <ClCompile Include="src\NTX\UI\ImguiManager.cpp" />
+    <ClCompile Include="src\NTX\Windows\Window.cpp" />
+    <ClCompile Include="src\NTX\ntxpch.cpp">
+      <PrecompiledHeader>Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Drawable\Text.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\StaticMeshComponent.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\StaticMesh.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\World.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\StaticMeshCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\UUID.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Stencil.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="src\NTX\Shader\PhongPS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\PhongPSSpecMap.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\PhongVS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\PhongPSBase.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\PhongVSBase.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\SolidPS.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Dist|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\TexturePS.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\TextureVS.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(OutDir)shaders/%(Filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="vendor\imgui\ImGui.vcxproj">
+      <Project>{C0FF640D-2C14-8DBE-F595-301E616989EF}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

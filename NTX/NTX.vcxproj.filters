@@ -1,0 +1,295 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="NTX">
+      <UniqueIdentifier>{DF09880B-4B13-887C-D48E-9E7C4097937C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Core">
+      <UniqueIdentifier>{97319D8A-83FE-F795-AC17-E63D98432D24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Graphics">
+      <UniqueIdentifier>{FF5CCA83-EBBF-5928-9445-92DE808725AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Graphics\Bindable">
+      <UniqueIdentifier>{BFDF0C20-2B4C-C81A-F43F-6078606BEA82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Graphics\Drawable">
+      <UniqueIdentifier>{B06D6190-1CDA-1C8B-E5CD-B4E851F93EF3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Graphics\Mesh">
+      <UniqueIdentifier>{1BCAF562-87E0-F3F8-D057-7F1A3CADC480}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Input">
+      <UniqueIdentifier>{1E65AFDE-8ACF-6355-D30D-15FB3FB741AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Shader">
+      <UniqueIdentifier>{A5887ACB-9140-BC18-FA47-9574E61E5709}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\UI">
+      <UniqueIdentifier>{AC84F2C3-9826-1D9A-81E1-30EE6D22A4EA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="NTX\Windows">
+      <UniqueIdentifier>{1923F571-85D8-6D67-0ECD-673E7A81646B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\NTX.h" />
+    <ClInclude Include="src\NTX\Application.h">
+      <Filter>NTX</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\GameFramework\AudioManager.h">
+      <Filter>NTX\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\EntryPoint.h">
+      <Filter>NTX\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\Utilities\Math\Math.h">
+      <Filter>NTX\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\GameFramework\RuntimeGlobalContext.h">
+      <Filter>NTX\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\GameFramework\TickManager.h">
+      <Filter>NTX\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\GameFramework\Tickable.h">
+      <Filter>NTX\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\Bindable.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\BindableBase.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\ConstantBuffers.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\IndexBuffer.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\InputLayout.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\PixelShader.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\Sampler.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\Texture.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\Topology.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\TransformCbuf.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\VertexBuffer.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Bindable\VertexShader.h">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Camera.h">
+      <Filter>NTX\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Drawable\Drawable.h">
+      <Filter>NTX\Graphics\Drawable</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Graphics\Graphics.h">
+      <Filter>NTX\Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Input\Keyboard.h">
+      <Filter>NTX\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Input\Mouse.h">
+      <Filter>NTX\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Logger.h">
+      <Filter>NTX</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\UI\ImguiManager.h">
+      <Filter>NTX\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Windows\NTXWin.h">
+      <Filter>NTX\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Windows\Window.h">
+      <Filter>NTX\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\ntxpch.h">
+      <Filter>NTX</Filter>
+    </ClInclude>
+    <ClInclude Include="src\NTX\Core\Utilities\FunctionLibrary\FunctionLibrary.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Vertex.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Text.h" />
+    <ClInclude Include="src\NTX\Core\Utilities\Color.h" />
+    <ClInclude Include="src\NTX\UI\Layer.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Actor.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\GameScene.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Scene.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\ComponentBase.h" />
+    <ClInclude Include="src\NTX\UI\SceneHierarchyPanel.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\StaticMeshComponent.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\StaticMesh.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework.h" />
+    <ClInclude Include="src\NTX\Graphics\Renderer\RenderPhase.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Model.h" />
+    <ClInclude Include="src\NTX\Core\Delegate.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Object.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\World.h" />
+    <ClInclude Include="src\NTX\Core\NTXStruct.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomManager.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\DetailCustomization.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\StaticMeshCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\DetailCustomizationBase.h" />
+    <ClInclude Include="src\NTX\UI\ContentBrowerPanel.h" />
+    <ClInclude Include="src\NTX\Core\Serializer\SceneSerializer.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\SceneComponent.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\SceneCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\DetailCustomLibrary.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\PointLightComponent.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\PointLightCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\BillboardComponent.h" />
+    <ClInclude Include="src\NTX\Graphics\Drawable\Billboard.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\PlayerController.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\BindableCodex.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Component\LightBaseComponent.h" />
+    <ClInclude Include="src\NTX\UI\DetailCustomizations\ComponentDetail\BillboardCompDetailCustom.h" />
+    <ClInclude Include="src\NTX\Core\Utilities\UUID.h" />
+    <ClInclude Include="src\NTX\Core\HAL\FileSystem.h" />
+    <ClInclude Include="src\NTX\Graphics\Bindable\Stencil.h" />
+    <ClInclude Include="src\NTX\Core\GameFramework\Physics\PhysicsSystem.h" />
+    <ClInclude Include="src\NTX\Core\Lib.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\NTX\Application.cpp">
+      <Filter>NTX</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Core\GameFramework\AudioManager.cpp">
+      <Filter>NTX\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Core\GameFramework\RuntimeGlobalContext.cpp">
+      <Filter>NTX\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Core\GameFramework\TickManager.cpp">
+      <Filter>NTX\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Core\GameFramework\Tickable.cpp">
+      <Filter>NTX\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\Bindable.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\ConstantBuffers.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\IndexBuffer.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\InputLayout.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\PixelShader.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\Sampler.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\Texture.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\Topology.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\TransformCbuf.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\VertexBuffer.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Bindable\VertexShader.cpp">
+      <Filter>NTX\Graphics\Bindable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Camera.cpp">
+      <Filter>NTX\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Drawable\Drawable.cpp">
+      <Filter>NTX\Graphics\Drawable</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Graphics\Graphics.cpp">
+      <Filter>NTX\Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Input\Keyboard.cpp">
+      <Filter>NTX\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Input\Mouse.cpp">
+      <Filter>NTX\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Logger.cpp">
+      <Filter>NTX</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\UI\ImguiManager.cpp">
+      <Filter>NTX\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Windows\Window.cpp">
+      <Filter>NTX\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\ntxpch.cpp">
+      <Filter>NTX</Filter>
+    </ClCompile>
+    <ClCompile Include="src\NTX\Core\Utilities\FunctionLibrary\FunctionLibrary.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\Math\Math.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\Text.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\Color.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Vertex.cpp" />
+    <ClCompile Include="src\NTX\UI\Layer.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Actor.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\GameScene.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Scene.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\ComponentBase.cpp" />
+    <ClCompile Include="src\NTX\UI\SceneHierarchyPanel.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\StaticMeshComponent.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\StaticMesh.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\Model.cpp" />
+    <ClCompile Include="src\NTX\Core\Delegate.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Object.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\World.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomManager.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\DetailCustomization.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\StaticMeshCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\UI\ContentBrowerPanel.cpp" />
+    <ClCompile Include="src\NTX\Core\Serializer\SceneSerializer.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\SceneComponent.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\SceneCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\DetailCustomLibrary.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\PointLightComponent.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\PointLightCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\BillboardComponent.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Drawable\Billboard.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\PlayerController.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Component\LightBaseComponent.cpp" />
+    <ClCompile Include="src\NTX\UI\DetailCustomizations\ComponentDetail\BillboardCompDetailCustom.cpp" />
+    <ClCompile Include="src\NTX\Core\Utilities\UUID.cpp" />
+    <ClCompile Include="src\NTX\Core\HAL\FileSystem.cpp" />
+    <ClCompile Include="src\NTX\Graphics\Bindable\Stencil.cpp" />
+    <ClCompile Include="src\NTX\Core\GameFramework\Physics\PhysicsSystem.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="src\NTX\Shader\PhongVS.hlsl">
+      <Filter>NTX\Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\TexturePS.hlsl">
+      <Filter>NTX\Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\TextureVS.hlsl">
+      <Filter>NTX\Shader</Filter>
+    </FxCompile>
+    <FxCompile Include="src\NTX\Shader\PhongPSSpecMap.hlsl" />
+    <FxCompile Include="src\NTX\Shader\PhongPS.hlsl" />
+    <FxCompile Include="src\NTX\Shader\PhongPSBase.hlsl" />
+    <FxCompile Include="src\NTX\Shader\PhongVSBase.hlsl" />
+    <FxCompile Include="src\NTX\Shader\SolidPS.hlsl" />
+  </ItemGroup>
+</Project>

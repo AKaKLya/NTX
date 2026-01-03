@@ -1,0 +1,192 @@
+Date : 2025-11-29 06:21:40
+Directory : f:\VSProT\NTX\NTX\src
+Total : 146 files,  6538 codes, 503 comments, 1413 blanks, all 8454 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| C++      |        131 |      6,280 |        480 |      1,362 |      8,122 |
+| HLSL     |         15 |        258 |         23 |         51 |        332 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++----------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                             | files      | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                |        146 |      6,538 |        503 |      1,413 |      8,454 |
+| . (Files)                                                                        |          1 |          7 |          1 |          1 |          9 |
+| NTX                                                                              |        145 |      6,531 |        502 |      1,412 |      8,445 |
+| NTX (Files)                                                                      |          6 |        325 |         27 |         70 |        422 |
+| NTX\Core                                                                         |         45 |      1,695 |         85 |        418 |      2,198 |
+| NTX\Core (Files)                                                                 |         20 |        540 |          3 |        132 |        675 |
+| NTX\Core\GameFramework                                                           |         25 |      1,155 |         82 |        286 |      1,523 |
+| NTX\Core\GameFramework (Files)                                                   |         13 |        712 |         52 |        155 |        919 |
+| NTX\Core\GameFramework\Component                                                 |          8 |        318 |         27 |        101 |        446 |
+| NTX\Core\GameFramework\Light                                                     |          4 |        125 |          3 |         30 |        158 |
+| NTX\Graphics                                                                     |         62 |      2,995 |        278 |        619 |      3,892 |
+| NTX\Graphics (Files)                                                             |          4 |        534 |         55 |        148 |        737 |
+| NTX\Graphics\Bindable                                                            |         25 |        746 |        151 |        158 |      1,055 |
+| NTX\Graphics\Drawable                                                            |         26 |      1,239 |         23 |        264 |      1,526 |
+| NTX\Graphics\Mesh                                                                |          6 |        471 |         49 |         48 |        568 |
+| NTX\Graphics\Renderer                                                            |          1 |          5 |          0 |          1 |          6 |
+| NTX\Input                                                                        |          4 |        450 |         33 |         86 |        569 |
+| NTX\Shader                                                                       |         15 |        258 |         23 |         51 |        332 |
+| NTX\UI                                                                           |         10 |        442 |         38 |        108 |        588 |
+| NTX\UI (Files)                                                                   |          8 |        429 |         37 |        103 |        569 |
+| NTX\UI\HierachyRegister                                                          |          2 |         13 |          1 |          5 |         19 |
+| NTX\Windows                                                                      |          3 |        366 |         18 |         60 |        444 |
++----------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++----------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                         | language | code       | comment    | blank      | total      |
++----------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| f:\VSProT\NTX\NTX\src\NTX.h                                                      | C++      |          7 |          1 |          1 |          9 |
+| f:\VSProT\NTX\NTX\src\NTX\Application.cpp                                        | C++      |        207 |         25 |         42 |        274 |
+| f:\VSProT\NTX\NTX\src\NTX\Application.h                                          | C++      |         45 |          0 |          6 |         51 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\AudioManager.cpp                                  | C++      |        144 |          2 |         25 |        171 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\AudioManager.h                                    | C++      |         31 |          0 |          5 |         36 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Color.cpp                                         | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Color.h                                           | C++      |         22 |          0 |          7 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Delegate.cpp                                      | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Delegate.h                                        | C++      |         37 |          0 |          7 |         44 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\EntryPoint.h                                      | C++      |          9 |          0 |          2 |         11 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\FunctionLibrary.cpp                               | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\FunctionLibrary.h                                 | C++      |         12 |          0 |          6 |         18 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework.h                                   | C++      |          2 |          0 |          0 |          2 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Actor.cpp                           | C++      |         60 |          2 |         16 |         78 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Actor.h                             | C++      |         89 |          1 |         23 |        113 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\BoxCollisionComponent.cpp | C++      |         35 |          3 |         12 |         50 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\BoxCollisionComponent.h   | C++      |         20 |          0 |          5 |         25 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\ComponentBase.cpp         | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\ComponentBase.h           | C++      |         24 |          0 |          9 |         33 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\PhysicsComponent.cpp      | C++      |        130 |         16 |         54 |        200 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\PhysicsComponent.h        | C++      |         59 |          8 |         10 |         77 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\StaticMeshComponent.cpp   | C++      |         24 |          0 |          5 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Component\StaticMeshComponent.h     | C++      |         24 |          0 |          5 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\GameScene.cpp                       | C++      |        159 |         18 |         31 |        208 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\GameScene.h                         | C++      |         82 |          0 |         14 |         96 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Light\LightBase.cpp                 | C++      |         17 |          0 |          4 |         21 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Light\LightBase.h                   | C++      |         20 |          0 |          3 |         23 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Light\PointLight.cpp                | C++      |         53 |          2 |         16 |         71 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Light\PointLight.h                  | C++      |         35 |          1 |          7 |         43 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Object.cpp                          | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Object.h                            | C++      |         13 |          0 |          5 |         18 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\PhysicsSystem.cpp                   | C++      |        167 |         21 |         33 |        221 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\PhysicsSystem.h                     | C++      |         62 |          5 |         11 |         78 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Ref.cpp                             | C++      |         20 |          0 |          4 |         24 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Scene.cpp                           | C++      |         22 |          5 |          8 |         35 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\Scene.h                             | C++      |         15 |          0 |          5 |         20 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\TestActor.cpp                       | C++      |         13 |          0 |          2 |         15 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\GameFramework\TestActor.h                         | C++      |          8 |          0 |          2 |         10 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Math.cpp                                          | C++      |         41 |          0 |         11 |         52 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Math.h                                            | C++      |         41 |          0 |         13 |         54 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\RuntimeGlobalContext.cpp                          | C++      |         24 |          1 |          7 |         32 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\RuntimeGlobalContext.h                            | C++      |         42 |          0 |          9 |         51 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\TickManager.cpp                                   | C++      |         33 |          0 |          6 |         39 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\TickManager.h                                     | C++      |         18 |          0 |          7 |         25 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Tickable.cpp                                      | C++      |         36 |          0 |          6 |         42 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\Tickable.h                                        | C++      |         15 |          0 |          6 |         21 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\World.cpp                                         | C++      |         16 |          0 |          8 |         24 |
+| f:\VSProT\NTX\NTX\src\NTX\Core\World.h                                           | C++      |         11 |          0 |          4 |         15 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Bindable.cpp                         | C++      |         18 |          0 |          8 |         26 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Bindable.h                           | C++      |         13 |          0 |          4 |         17 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\BindableBase.h                       | C++      |         11 |          0 |          2 |         13 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\ConstantBuffers.cpp                  | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\ConstantBuffers.h                    | C++      |         70 |          0 |         15 |         85 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\IndexBuffer.cpp                      | C++      |         25 |          0 |          7 |         32 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\IndexBuffer.h                        | C++      |         12 |          0 |          4 |         16 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\InputLayout.cpp                      | C++      |         15 |          0 |          4 |         19 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\InputLayout.h                        | C++      |         10 |          0 |          4 |         14 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\PixelShader.cpp                      | C++      |         15 |          0 |          4 |         19 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\PixelShader.h                        | C++      |         11 |          0 |          4 |         15 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Sampler.cpp                          | C++      |         24 |          0 |          5 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Sampler.h                            | C++      |         10 |          0 |          4 |         14 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Texture.cpp                          | C++      |         17 |          1 |          6 |         24 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Texture.h                            | C++      |         12 |          0 |          4 |         16 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Topology.cpp                         | C++      |         10 |          0 |          4 |         14 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Topology.h                           | C++      |         10 |          0 |          4 |         14 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\TransformCbuf.cpp                    | C++      |         29 |          1 |          8 |         38 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\TransformCbuf.h                      | C++      |         20 |          0 |          5 |         25 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Vertex.cpp                           | C++      |          2 |          0 |          0 |          2 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\Vertex.h                             | C++      |        330 |        149 |         42 |        521 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\VertexBuffer.cpp                     | C++      |          7 |          0 |          3 |         10 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\VertexBuffer.h                       | C++      |         41 |          0 |          6 |         47 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\VertexShader.cpp                     | C++      |         19 |          0 |          6 |         25 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Bindable\VertexShader.h                       | C++      |         13 |          0 |          4 |         17 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Camera.cpp                                    | C++      |        119 |          9 |         33 |        161 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Camera.h                                      | C++      |         28 |          0 |          7 |         35 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\AssTest.cpp                          | C++      |         54 |          0 |         17 |         71 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\AssTest.h                            | C++      |         11 |          0 |          2 |         13 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Box.cpp                              | C++      |         56 |          4 |         12 |         72 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Box.h                                | C++      |         14 |          0 |          7 |         21 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Drawable.cpp                         | C++      |         32 |          0 |          7 |         39 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Drawable.h                           | C++      |         25 |          0 |         12 |         37 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\DrawableBase.h                       | C++      |         44 |          0 |          8 |         52 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Melon.cpp                            | C++      |         87 |          1 |         14 |        102 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Melon.h                              | C++      |         30 |          2 |          4 |         36 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Model.cpp                            | C++      |        152 |          0 |         37 |        189 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Model.h                              | C++      |         40 |          0 |          9 |         49 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Pyramid.cpp                          | C++      |         80 |          2 |         14 |         96 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Pyramid.h                            | C++      |         28 |          2 |          4 |         34 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Sheet.cpp                            | C++      |         79 |          0 |         15 |         94 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Sheet.h                              | C++      |         28 |          2 |          4 |         34 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\SkinnedBox.cpp                       | C++      |         80 |          0 |         12 |         92 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\SkinnedBox.h                         | C++      |         28 |          2 |          4 |         34 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\SolidSphere.cpp                      | C++      |         51 |          0 |         13 |         64 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\SolidSphere.h                        | C++      |         12 |          0 |          4 |         16 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\StaticMesh.cpp                       | C++      |         89 |          0 |         24 |        113 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\StaticMesh.h                         | C++      |         19 |          0 |          3 |         22 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\TestObjec.h                          | C++      |         56 |          2 |          3 |         61 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Text.cpp                             | C++      |         41 |          1 |          8 |         50 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\Text.h                               | C++      |         27 |          0 |          5 |         32 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\TexturedQuad.cpp                     | C++      |         63 |          5 |         17 |         85 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Drawable\TexturedQuad.h                       | C++      |         13 |          0 |          5 |         18 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Graphics.cpp                                  | C++      |        310 |         42 |         83 |        435 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Graphics.h                                    | C++      |         77 |          4 |         25 |        106 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Mesh\Cone.h                                   | C++      |         51 |          5 |          7 |         63 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Mesh\Cube.h                                   | C++      |        148 |          0 |         12 |        160 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Mesh\IndexedTriangleList.h                    | C++      |         47 |          2 |          5 |         54 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Mesh\Plane.h                                  | C++      |         68 |         27 |         10 |        105 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Mesh\Prism.h                                  | C++      |         73 |          7 |          7 |         87 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Mesh\Sphere.h                                 | C++      |         84 |          8 |          7 |         99 |
+| f:\VSProT\NTX\NTX\src\NTX\Graphics\Renderer\RenderPhase.h                        | C++      |          5 |          0 |          1 |          6 |
+| f:\VSProT\NTX\NTX\src\NTX\Input\Keyboard.cpp                                     | C++      |         97 |          0 |         18 |        115 |
+| f:\VSProT\NTX\NTX\src\NTX\Input\Keyboard.h                                       | C++      |         77 |         25 |         18 |        120 |
+| f:\VSProT\NTX\NTX\src\NTX\Input\Mouse.cpp                                        | C++      |        173 |          2 |         32 |        207 |
+| f:\VSProT\NTX\NTX\src\NTX\Input\Mouse.h                                          | C++      |        103 |          6 |         18 |        127 |
+| f:\VSProT\NTX\NTX\src\NTX\Logger.cpp                                             | C++      |         13 |          2 |          5 |         20 |
+| f:\VSProT\NTX\NTX\src\NTX\Logger.h                                               | C++      |         21 |          0 |          8 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\ColorBlendPS.hlsl                               | HLSL     |          4 |          0 |          0 |          4 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\ColorBlendVS.hlsl                               | HLSL     |         16 |          0 |          2 |         18 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\ColorIndexPS.hlsl                               | HLSL     |          8 |          0 |          1 |          9 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\ColorIndexVS.hlsl                               | HLSL     |          8 |          0 |          1 |          9 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\PhongPS.hlsl                                    | HLSL     |         26 |          5 |          8 |         39 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\PhongPSBase.hlsl                                | HLSL     |         31 |          0 |          6 |         37 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\PhongPSSpecMap.hlsl                             | HLSL     |         27 |          8 |          9 |         44 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\PhongVS.hlsl                                    | HLSL     |         22 |          2 |          5 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\PhongVSBase.hlsl                                | HLSL     |         20 |          2 |          5 |         27 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\SolidPS.hlsl                                    | HLSL     |          9 |          0 |          1 |         10 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\SolidVS.hlsl                                    | HLSL     |          9 |          0 |          1 |         10 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\TexturePS.hlsl                                  | HLSL     |          6 |          0 |          2 |          8 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\TextureVS.hlsl                                  | HLSL     |         21 |          0 |          3 |         24 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\TexturedPhongPS.hlsl                            | HLSL     |         30 |          6 |          5 |         41 |
+| f:\VSProT\NTX\NTX\src\NTX\Shader\TexturedPhongVS.hlsl                            | HLSL     |         21 |          0 |          2 |         23 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\HierachyRegister\HierachyRegister.cpp               | C++      |          6 |          1 |          2 |          9 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\HierachyRegister\HierachyRegister.h                 | C++      |          7 |          0 |          3 |         10 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\HierarchyManager.cpp                                | C++      |         30 |          0 |          7 |         37 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\HierarchyManager.h                                  | C++      |         24 |          0 |          4 |         28 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\ImguiManager.cpp                                    | C++      |         91 |         12 |         24 |        127 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\ImguiManager.h                                      | C++      |         11 |          0 |          4 |         15 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\Layer.cpp                                           | C++      |          2 |          0 |          1 |          3 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\Layer.h                                             | C++      |         18 |          0 |          3 |         21 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\SceneHierarchyPanel.cpp                             | C++      |        230 |         24 |         55 |        309 |
+| f:\VSProT\NTX\NTX\src\NTX\UI\SceneHierarchyPanel.h                               | C++      |         23 |          1 |          5 |         29 |
+| f:\VSProT\NTX\NTX\src\NTX\Windows\NTXWin.h                                       | C++      |         14 |          0 |          2 |         16 |
+| f:\VSProT\NTX\NTX\src\NTX\Windows\Window.cpp                                     | C++      |        298 |         18 |         48 |        364 |
+| f:\VSProT\NTX\NTX\src\NTX\Windows\Window.h                                       | C++      |         54 |          0 |         10 |         64 |
+| f:\VSProT\NTX\NTX\src\NTX\ntxpch.cpp                                             | C++      |          6 |          0 |          2 |          8 |
+| f:\VSProT\NTX\NTX\src\NTX\ntxpch.h                                               | C++      |         33 |          0 |          7 |         40 |
+| Total                                                                            |          |      6,538 |        503 |      1,413 |      8,454 |
++----------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
